@@ -5,7 +5,7 @@ date: 2026-12-29 15:00:00 +0900
 categories: [책]
 tags: [네트워크, 네트워크입문, 데이터센터, 클라우드, 길벗]
 lang: ko-KR
-image: /assets/img/posts/network-primer-2e/cover.png
+image: /assets/img/posts/network-primer-2e/cover-2.png
 ---
 
 『IT 엔지니어를 위한 네트워크 입문』 개정2판의 예약 판매가 시작됐습니다. 2020년 10월에 고재성 님과 함께 1판을 낸 지 6년 만입니다. 책은 2027년 1월 4일(월)부터 배송됩니다.
