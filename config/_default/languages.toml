@@ -7,7 +7,7 @@
     displayName = "한국어"
     isoCode = "ko"
     dateFormat = "2006년 1월 2일"
-    description = "보안과 네트워크, 그리고 기업이 AI를 안전하게 쓰는 방법을 정리합니다."
+    description = "보안과 네트워크, 기업이 AI를 안전하게 쓰는 방법을 쉽게 풀어 흘려보내는(flow) 우진의 공간, woojinflow입니다."
     copyright = "© { year } 우진(이상훈). 따로 적지 않은 글과 그림의 저작권은 글쓴이에게 있습니다."
     [ko.params.author]
       name = "우진(이상훈)"
