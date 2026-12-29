@@ -24,7 +24,7 @@
     displayName = "English"
     isoCode = "en"
     dateFormat = "Jan 2, 2006"
-    description = "Posts I have written in English. The rest of this blog is in Korean."
+    description = "Welcome to woojinflow, Woojin's space where ideas on security, networking and the safe use of AI in business flow in plain words."
     copyright = "© { year } Woojin (SangHoon) Lee. Unless noted otherwise, the author keeps all rights to the posts and images on this site."
     [english.params.author]
       name = "Woojin (SangHoon) Lee"
