@@ -1,0 +1,33 @@
+[ko]
+  locale = "ko-KR"
+  label = "한국어"
+  weight = 1
+  title = "Woojin Flow"
+  [ko.params]
+    displayName = "한국어"
+    isoCode = "ko"
+    dateFormat = "2006년 1월 2일"
+    description = "보안과 네트워크, 그리고 기업이 AI를 안전하게 쓰는 방법을 정리합니다."
+    copyright = "© { year } 우진(이상훈). 따로 적지 않은 글과 그림의 저작권은 글쓴이에게 있습니다."
+    [ko.params.author]
+      name = "우진(이상훈)"
+      headline = "Security · Network · Enterprise AI"
+      image = "img/author.png"
+      links = [{ github = "https://github.com/woojinflow" }, { rss = "/feed.xml" }]
+
+[english]
+  locale = "en"
+  label = "English"
+  weight = 2
+  title = "Woojin Flow"
+  [english.params]
+    displayName = "English"
+    isoCode = "en"
+    dateFormat = "Jan 2, 2006"
+    description = "Posts I have written in English. The rest of this blog is in Korean."
+    copyright = "© { year } Woojin (SangHoon) Lee. Unless noted otherwise, the author keeps all rights to the posts and images on this site."
+    [english.params.author]
+      name = "Woojin (SangHoon) Lee"
+      headline = "Security · Network · Enterprise AI"
+      image = "img/author.png"
+      links = [{ github = "https://github.com/woojinflow" }, { rss = "/english/feed.xml" }]

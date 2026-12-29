@@ -1,0 +1,14 @@
+{{- /* 검색 목록: 지금 언어의 글과 소개만 담는다. 태그와 카테고리 화면은 뺀다 */ -}}
+{{- $index := slice -}}
+{{- range site.RegularPages -}}
+  {{- $index = $index | append (dict
+    "date" (cond .Date.IsZero "" (.Date | time.Format site.Language.Params.dateFormat))
+    "title" .Title
+    "section" (.CurrentSection.Title)
+    "summary" (.Summary | plainify | htmlUnescape)
+    "content" .Plain
+    "permalink" .RelPermalink
+    "externalUrl" .Params.externalUrl
+    "type" .Type) -}}
+{{- end -}}
+{{- $index | jsonify -}}

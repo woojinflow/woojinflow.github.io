@@ -1,0 +1,6 @@
+article:
+  reading_time:
+    one: "읽는 시간 {{ .Count }}분"
+    other: "읽는 시간 {{ .Count }}분"
+footer:
+  powered_by: "{{ .Hugo }}, {{ .Theme }}로 만들었습니다"

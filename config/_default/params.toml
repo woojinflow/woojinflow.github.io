@@ -1,0 +1,57 @@
+colorScheme = "woojin"
+defaultAppearance = "light"
+autoSwitchAppearance = true
+enableSearch = true
+enableCodeCopy = true
+mainSections = ["posts"]
+thumbnailAspectRatio = "1.905" # 표지 그림 1200x630
+smartTOC = true
+
+[seo]
+  metaDescriptionOrder = ["description", "summary", "site"]
+
+[header]
+  layout = "fixed"
+  mobileMenuStyle = "dropdown"
+
+[footer]
+  showMenu = false
+  showCopyright = true
+  showThemeAttribution = true
+  showAppearanceSwitcher = true
+  showScrollToTop = true
+
+[homepage]
+  layout = "editorial"
+  showRecent = true
+  showRecentItems = 7
+  showRecentTitle = false
+  showMoreLink = false
+  magazineView = true
+
+[article]
+  showDate = true
+  showAuthor = false
+  showAuthorBottom = false
+  showHero = true
+  heroStyle = "basic"
+  showHeadingAnchors = true
+  showPagination = true
+  showReadingTime = true
+  showWordCount = false
+  showTableOfContents = true
+  showTaxonomies = true
+  showRelatedContent = false
+  sharingLinks = ["linkedin", "facebook", "twitter", "email"]
+
+[list]
+  showDescription = true
+  groupByYear = true
+  showTableOfContents = false
+
+[taxonomy]
+  showTermCount = true
+
+[term]
+  groupByYear = false
+  showTableOfContents = false

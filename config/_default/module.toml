@@ -1,0 +1,30 @@
+# 글 그림은 assets/img/posts 에 두고, 원본 주소(/assets/img/posts/...)도 그대로 살린다.
+# 한글 글은 content/ko, 영어 글은 content/en 에 둔다.
+[[mounts]]
+  source = "assets"
+  target = "assets"
+[[mounts]]
+  source = "assets/img/posts"
+  target = "assets/assets/img/posts"
+[[mounts]]
+  source = "assets/img/posts"
+  target = "static/assets/img/posts"
+[[mounts]]
+  source = "static"
+  target = "static"
+[[mounts]]
+  source = "layouts"
+  target = "layouts"
+[[mounts]]
+  source = "i18n"
+  target = "i18n"
+[[mounts]]
+  source = "content/ko"
+  target = "content"
+  [mounts.sites.matrix]
+    languages = ["ko"]
+[[mounts]]
+  source = "content/en"
+  target = "content"
+  [mounts.sites.matrix]
+    languages = ["english"]

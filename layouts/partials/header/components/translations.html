@@ -1,0 +1,10 @@
+{{- /* 다른 언어로 가는 링크 하나. 번역된 글이 있으면 그 글로, 없으면 그 언어의 첫 화면으로 간다 */ -}}
+{{- $page := . -}}
+{{- range hugo.Sites -}}
+  {{- if ne .Language.Lang $page.Language.Lang -}}
+    {{- $target := .Home -}}
+    {{- $lang := .Language.Lang -}}
+    {{- range $page.Translations -}}{{- if eq .Language.Lang $lang -}}{{- $target = . -}}{{- end -}}{{- end -}}
+    <a class="flex items-center text-sm font-medium bf-icon-color-hover" href="{{ $target.RelPermalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Locale }}">{{ .Language.Params.displayName }}</a>
+  {{- end -}}
+{{- end -}}

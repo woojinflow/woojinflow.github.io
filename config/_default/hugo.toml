@@ -1,0 +1,38 @@
+# Woojin Flow: Hugo + Blowfish
+baseURL = "https://woojinflow.github.io/"
+theme = "blowfish"
+defaultContentLanguage = "ko"
+defaultContentLanguageInSubdir = false
+timeZone = "Asia/Seoul"
+hasCJKLanguage = true
+enableRobotsTXT = true
+titleCaseStyle = "none"
+capitalizeListTitles = false
+summaryLength = 0
+buildDrafts = false
+buildFuture = false
+
+[pagination]
+  pagerSize = 20
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# 지금 블로그와 같은 /feed.xml 을 유지한다
+[outputFormats.RSS]
+  mediaType = "application/rss+xml"
+  baseName = "feed"
+
+[related]
+  threshold = 30
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 40

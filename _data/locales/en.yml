@@ -1,9 +1,0 @@
-# Overrides only the theme's copyright notice.
-copyright:
-  license:
-    template: false
-  brief: All rights reserved.
-  verbose: Unless noted otherwise, the author keeps all rights to the posts and images on this site.
-
-tabs:
-  english: English

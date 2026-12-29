@@ -1,0 +1,34 @@
+/* Woojin Flow: 바탕은 흰색·검정·회색, 포인트는 청록 하나 */
+:root {
+  --color-neutral: 255, 255, 255;
+  --color-neutral-50: 250, 250, 250;
+  --color-neutral-100: 245, 245, 245;
+  --color-neutral-200: 229, 229, 229;
+  --color-neutral-300: 212, 212, 212;
+  --color-neutral-400: 163, 163, 163;
+  --color-neutral-500: 107, 107, 107;
+  --color-neutral-600: 82, 82, 82;
+  --color-neutral-700: 56, 56, 56;
+  --color-neutral-800: 18, 18, 18;
+  --color-neutral-900: 28, 28, 28;
+  --color-primary-50: 240, 250, 249;
+  --color-primary-100: 209, 241, 237;
+  --color-primary-200: 163, 226, 219;
+  --color-primary-300: 111, 207, 198;
+  --color-primary-400: 65, 189, 180;
+  --color-primary-500: 30, 150, 143;
+  --color-primary-600: 14, 116, 112;
+  --color-primary-700: 13, 93, 91;
+  --color-primary-800: 14, 74, 74;
+  --color-primary-900: 11, 51, 73;
+  --color-secondary-50: 250, 250, 250;
+  --color-secondary-100: 245, 245, 245;
+  --color-secondary-200: 229, 229, 229;
+  --color-secondary-300: 212, 212, 212;
+  --color-secondary-400: 163, 163, 163;
+  --color-secondary-500: 107, 107, 107;
+  --color-secondary-600: 82, 82, 82;
+  --color-secondary-700: 56, 56, 56;
+  --color-secondary-800: 18, 18, 18;
+  --color-secondary-900: 28, 28, 28;
+}
