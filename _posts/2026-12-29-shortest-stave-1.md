@@ -8,6 +8,8 @@ lang: ko-KR
 image: /assets/img/posts/shortest-stave-1/cover.png
 ---
 
+[Read in English: Where is your shortest stave today?](/posts/shortest-stave-1-en/)
+
 보안 투자를 아무리 늘려도, 물은 가장 짧은 판자에서 샙니다.
 
 2026년 12월 15일 전자신문 CIO·CISO 조찬세미나에서 「AI 시대, 가장 짧은 판자는 어디인가」를 발표했습니다. 못 오신 분들을 위해 두 편으로 정리합니다.

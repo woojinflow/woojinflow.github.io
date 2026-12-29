@@ -8,6 +8,8 @@ lang: ko-KR
 image: /assets/img/posts/shortest-stave-2/cover.png
 ---
 
+[Read in English: Five things coming to physical security in the next three years](/posts/shortest-stave-2-en/)
+
 사이버보안에서 일어난 일은 몇 년 뒤 물리보안에서 반복됩니다. 제가 물리보안의 앞날을 내다볼 때 쓰는 법칙입니다.
 
 3년 전 이 법칙으로 물리보안에 대한 예측 8개를 말씀드렸고, 지금 채점해 보니 7개가 현실이 됐습니다. 채점 결과는 앞 글 [「지금, 가장 짧은 판자는 어디인가」](/posts/shortest-stave-1/)에 정리했습니다. 이 글에서는 같은 법칙으로 다음 3년을 내다봅니다. 2026년 12월 15일 전자신문 CIO·CISO 조찬세미나에서 발표한 내용입니다.
