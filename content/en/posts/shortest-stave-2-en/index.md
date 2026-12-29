@@ -14,7 +14,7 @@ url: "/posts/shortest-stave-2-en/"
 
 What happens in cybersecurity repeats in physical security a few years later. This is the rule I use to look ahead in physical security.
 
-Three years ago, I used it to make eight predictions. Graded today, seven have come true. The scorecard is in the previous post, ["Where is your shortest stave today?"](/posts/shortest-stave-1-en/) In this post, I use the same rule to look at the next three years. It comes from a talk I gave on December 15, 2026, at a CIO and CISO seminar hosted by ETNews, a Korean IT daily.
+Three years ago, I used it to make eight predictions. Graded today, seven have come true. The scorecard is in the previous post, ["Where is your shortest stave today?"](/posts/shortest-stave-1-en/) In this post, I use the same rule to make my personal predictions for the next three years. It comes from a talk I gave on December 15, 2026, at a CIO and CISO seminar hosted by ETNews, a Korean IT daily.
 
 ## Cyber goes first, physical follows
 
@@ -32,7 +32,7 @@ So I took what AI has already changed in cybersecurity and applied it to physica
 | AI fabricates identities | ④ Physical and digital identity become one | 2-3 years |
 | Accountability moved up to executives | ⑤ Physical security has to be proven with evidence | 1-3 years |
 
-The timelines are my personal outlook.
+All five predictions and their timelines are my own. They are not predictions or official positions of the company I work for.
 
 ## ① AI wearables become a new channel for data leaks (1-2 years)
 

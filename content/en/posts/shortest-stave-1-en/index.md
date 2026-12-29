@@ -70,7 +70,7 @@ Physical security touches all three.
 
 "Attackers do not separate cyber from physical. So why do we split the defense in two?"
 
-Three years ago, I started from this question and shared eight predictions about physical security with the Korean market. Graded today, seven came true and one is still in progress.
+Three years ago, I started from this question and shared eight predictions about physical security with the Korean market. These were my personal predictions, not my company's. Graded today, seven came true and one is still in progress.
 
 | Result | Prediction |
 |---|---|
@@ -84,6 +84,8 @@ Three years ago, I started from this question and shared eight predictions about
 | True | ⑧ Physical security becomes the shortest stave |
 
 I did the grading myself. The figure for ① comes from an on-site survey at the 2026 CISO Summit. The figures for ② to ④ come from a 2026 survey by Verkada, where I work, and the research firm Dynata, which included 210 organizations in Korea.
+
+There is a reason they came true. Physical security is following, a few years later, what already happened in cybersecurity.
 
 Here they are, one by one.
 
