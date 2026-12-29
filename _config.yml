@@ -6,7 +6,7 @@ theme: jekyll-theme-chirpy
 # The language of the webpage › http://www.lingoes.net/en/translator/langcode.htm
 # If it has the same name as one of the files in folder `_data/locales`, the layout language will also be changed,
 # otherwise, the layout language will use the default value of 'en'.
-lang: en
+lang: ko-KR
 
 # Change to your timezone › https://zones.arilyn.cc
 timezone: Asia/Seoul
@@ -14,19 +14,19 @@ timezone: Asia/Seoul
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Woojin Lee # the main title
+title: Woojin Flow # the main title
 
-tagline: Enterprise AI · Network · Security · IAM # it will display as the subtitle
+tagline: Security · Network · Enterprise AI # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Notes and builds on enterprise AI adoption, agentic software development, and security for regulated industries.
+  보안과 네트워크, 그리고 기업이 AI를 안전하게 쓰는 방법을 정리합니다.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://woojinlsh.github.io"
+url: "https://woojinflow.github.io"
 
 github:
-  username: woojinlsh # change to your GitHub username
+  username: woojinflow # change to your GitHub username
 
 twitter:
   username: # change to your Twitter username
@@ -34,12 +34,12 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Woojin Lee
+  name: 우진(이상훈)
   email: # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
-    - https://github.com/woojinlsh # change to your GitHub homepage
+    - https://github.com/woojinflow # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
