@@ -6,6 +6,7 @@ enableCodeCopy = true
 mainSections = ["posts"]
 thumbnailAspectRatio = "1.905" # 표지 그림 1200x630
 smartTOC = true
+goatcounterCode = "woojinlsh" # 방문 통계: 코드.goatcounter.com 의 "코드". 비우면 통계를 쓰지 않는다
 
 [seo]
   metaDescriptionOrder = ["description", "summary", "site"]
